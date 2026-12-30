@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://samirtwf.github.io/sitemap.xml
